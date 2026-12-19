@@ -132,8 +132,9 @@ type KeycloakAPIClient struct {
 	// Client Attributes.
 	// +optional
 	Attributes map[string]string `json:"attributes,omitempty"`
-	// True if Full Scope is allowed.
+	// True if Full Scope is allowed. Defaults to false if not specified.
 	// +optional
+	// +kubebuilder:default:=false
 	FullScopeAllowed *bool `json:"fullScopeAllowed,omitempty"`
 	// Node registration timeout.
 	// +optional
