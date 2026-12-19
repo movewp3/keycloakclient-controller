@@ -480,7 +480,9 @@ spec:
                     description: True if this client supports Front Channel logout.
                     type: boolean
                   fullScopeAllowed:
-                    description: True if Full Scope is allowed.
+                    default: false
+                    description: True if Full Scope is allowed. Defaults to false if
+                      not specified.
                     type: boolean
                   id:
                     description: Client ID. If not specified, automatically generated.
